@@ -99,6 +99,10 @@ Then open `Book_recs.ipynb` in Jupyter, VS Code, or Google Colab and run the cel
 
 - **Adedipe Teminioluwa Joshua 24/0140** (model development, evaluation, report)
 - **Adedeji Samod Adebayo 24/0698** (github repo and readme)
+- **Olisambu Samuel Nwakor 24/0028** (conclusion and future work)
+- **Adetimehin Rereoluwa Paul 24/2122**(Methodology section)
+- **Amubieya David O.  24/2380** (Introduction & Dataset sections)
+- **Inaro Tedros Chukwuka 24/0086** (proofread and format the project)
 
 
 ## Acknowledgements
