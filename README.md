@@ -103,6 +103,7 @@ Then open `Book_recs.ipynb` in Jupyter, VS Code, or Google Colab and run the cel
 - **Adetimehin Rereoluwa Paul 24/2122**(Methodology section)
 - **Amubieya David O.  24/2380** (Introduction & Dataset sections)
 - **Inaro Tedros Chukwuka 24/0086** (proofread and format the project)
+- **Fasanmi Okikiola Morayo 24/1348** (Results table and limitations)
 
 
 ## Acknowledgements
